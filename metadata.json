@@ -1,0 +1,6 @@
+{
+  "name": "Salon Impérial Casino",
+  "description": "Plateforme de casino privée haute sécurité avec Poker, Blackjack, Roulette Européenne, Machines à Sous, Casino Live et gestion financière en Dinars et Millimes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

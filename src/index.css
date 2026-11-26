@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cinzel", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: #f6f4ef;
+    color: #0b0f19;
+    font-weight: 600;
+  }
+
+  h1, h2, h3, h4 {
+    color: #0b0f19;
+    font-weight: 800;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes reelSpinBlur {
+  0% {
+    transform: translateY(-18px);
+    opacity: 0.7;
+  }
+  50% {
+    transform: translateY(10px);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.animate-reel-drop {
+  animation: reelSpinBlur 0.24s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes cardDeal {
+  0% {
+    transform: translateY(-14px) scale(0.95);
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+  }
+}
+
+.animate-card-deal {
+  animation: cardDeal 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
